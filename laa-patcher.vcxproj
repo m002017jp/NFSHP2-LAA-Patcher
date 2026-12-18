@@ -44,6 +44,8 @@
       <OptimizeReferences>true</OptimizeReferences>
       <!-- asInvoker manifest: no file virtualization, so a refused write in Program Files is reported, not redirected -->
       <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+      <!-- only the pdb file name in the exe, not this machine's path (as weather.vcxproj / d3d8-proxy.vcxproj) -->
+      <AdditionalOptions>/PDBALTPATH:%_PDB% %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
