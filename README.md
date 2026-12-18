@@ -52,11 +52,6 @@ To undo the default mode, just delete `nfshp2_laa.exe`. The messages appear in E
 
 **Is it on?** The mod host writes `memory at start: LAA` into its log (set `Log=1` in `Mod\NFSHP2-host.ini`; the log is `Mod\NFSHP2-mods.log`, or `scripts\NFSHP2-mods.log` with the ASI package).
 
-## How it was tested
-
-- **The patcher:** 31 automatic checks on copies of the real files — the patched exe equals, byte for byte, the LAA exe the mods have been developed with since September 2026; the SafeDisc exe, unknown files, DLLs, a write-protected folder and an exe in use are all refused without leaving anything behind. The PowerShell version passes the same checks.
-- **The game above 2 GB:** a patched exe is only really tested once it gets memory above 2 GB, and normally Windows hands that out last. So for the test every free byte below 2 GB was reserved before the game started, which forces everything the game and the mods allocate above 2 GB. With Weather 0.9.3.0 + Car Slots 1.0.0.0, each of the three packages (Standard, DXVK, ASI) drove one lap on each of four tracks on the patched exe: 12 laps, no crash, no error, the pictures normal. (A small test program with the typical bug of a 32-bit program that is not ready for LAA does fail under the same test, so the method finds such bugs.)
-
 ## Antivirus
 
 The program is not signed, and some antivirus programs distrust any tool that changes an exe. Compare the SHA-256 on the release page, read `laa-patcher.ps1`, or build the program yourself from [`nfshp2_laa_patcher.cpp`](nfshp2_laa_patcher.cpp) (Visual Studio 2022, `laa-patcher.vcxproj`, Release | Win32; `tests/run_tests.ps1` runs the checks).
@@ -77,8 +72,6 @@ The program is not signed, and some antivirus programs distrust any tool that ch
 
 **使い方：** `nfshp2-laa-patcher.exe` をゲームフォルダ（`nfshp2.exe` の隣）にコピーしてダブルクリック → **`nfshp2_laa.exe`** が作られます（`nfshp2.exe` は変わりません）。今後は `nfshp2_laa.exe` で起動してください。ゲームが `C:\Program Files (x86)` の下にある場合は「管理者として実行」。`--in-place` で `nfshp2.exe` 自体を変更（元は `nfshp2.exe.before-laa`）、`--restore` で元に戻す、`--check` で確認だけ。`laa-patcher.ps1` は同じ処理の PowerShell 版です。
 
-**テスト：** パッチ済み exe の 2 GB 以上のメモリを強制的に使わせた状態で、Weather + Car Slots の 3 パッケージそれぞれ 4 コース 1 周ずつ（計 12 周）走行し、クラッシュ・エラーなし。
-
 **確認：** フラグが立っていると MOD ホストのログに `memory at start: LAA` と出ます（`Mod\NFSHP2-host.ini` で `Log=1`）。
 
 **ウイルス対策ソフト：** 署名のないプログラムです。リリースページの SHA-256 と照合するか、`laa-patcher.ps1` または [`nfshp2_laa_patcher.cpp`](nfshp2_laa_patcher.cpp) のソースコードをお使いください。
@@ -98,8 +91,6 @@ The program is not signed, and some antivirus programs distrust any tool that ch
 - 適用 **nfshp2.exe v2.42 No-CD fixed**（2,965,504 位元組）。有 SafeDisc 的光碟版不處理；其他檔案不加 `--force` 就不修改。
 
 **使用方法：** 把 `nfshp2-laa-patcher.exe` 複製到遊戲資料夾（`nfshp2.exe` 旁邊）後雙擊 → 產生 **`nfshp2_laa.exe`**（`nfshp2.exe` 不變）。之後請用 `nfshp2_laa.exe` 啟動遊戲。遊戲裝在 `C:\Program Files (x86)` 底下時，請「以系統管理員身分執行」。`--in-place` 直接修改 `nfshp2.exe`（原檔保留為 `nfshp2.exe.before-laa`），`--restore` 還原，`--check` 只檢查。`laa-patcher.ps1` 是同樣功能的 PowerShell 版。
-
-**測試：** 強迫遊戲只用 2 GB 以上的記憶體，Weather + Car Slots 三種套件各跑 4 條賽道一圈（共 12 圈），沒有當掉、沒有錯誤。
 
 **確認：** 旗標開啟時，mod host 的 log 會寫 `memory at start: LAA`（把 `Mod\NFSHP2-host.ini` 的 `Log` 改成 1）。
 
