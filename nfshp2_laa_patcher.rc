@@ -16,6 +16,7 @@ BEGIN
             VALUE "CompanyName", "NFSHP2 mods (unofficial)"
             VALUE "FileDescription", "NFSHP2 LAA Patcher: sets the Large Address Aware flag in nfshp2.exe"
             VALUE "FileVersion", "1.0.0.0"
+            VALUE "LegalCopyright", "Copyright (c) 2026 Mori. MIT License."
             VALUE "InternalName", "nfshp2-laa-patcher"
             VALUE "OriginalFilename", "nfshp2-laa-patcher.exe"
             VALUE "ProductName", "NFSHP2 LAA Patcher"

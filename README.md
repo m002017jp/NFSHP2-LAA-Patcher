@@ -56,6 +56,10 @@ To undo the default mode, just delete `nfshp2_laa.exe`. The messages appear in E
 
 The program is not signed, and some antivirus programs distrust any tool that changes an exe. Compare the SHA-256 on the release page, read `laa-patcher.ps1`, or build the program yourself from [`nfshp2_laa_patcher.cpp`](nfshp2_laa_patcher.cpp) (Visual Studio 2022, `laa-patcher.vcxproj`, Release | Win32; `tests/run_tests.ps1` runs the checks).
 
+## License
+
+MIT — see [LICENSE](LICENSE). Need for Speed and Hot Pursuit are trademarks of Electronic Arts; this is an unofficial fan tool and does not include any game files.
+
 ---
 
 ## 日本語
@@ -76,6 +80,8 @@ The program is not signed, and some antivirus programs distrust any tool that ch
 
 **ウイルス対策ソフト：** 署名のないプログラムです。リリースページの SHA-256 と照合するか、`laa-patcher.ps1` または [`nfshp2_laa_patcher.cpp`](nfshp2_laa_patcher.cpp) のソースコードをお使いください。
 
+**ライセンス：** MIT（[LICENSE](LICENSE)）。
+
 ---
 
 ## 繁體中文
@@ -95,3 +101,5 @@ The program is not signed, and some antivirus programs distrust any tool that ch
 **確認：** 旗標開啟時，mod host 的 log 會寫 `memory at start: LAA`（把 `Mod\NFSHP2-host.ini` 的 `Log` 改成 1）。
 
 **防毒軟體：** 本程式沒有數位簽章。請對照發佈頁的 SHA-256，或改用 `laa-patcher.ps1`、[`nfshp2_laa_patcher.cpp`](nfshp2_laa_patcher.cpp) 的原始碼。
+
+**授權：** MIT（[LICENSE](LICENSE)）。
